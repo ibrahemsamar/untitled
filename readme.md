@@ -1,3 +1,4 @@
-## Hello, Git!
+## Welcome to Git!
 
-I'm adding this from 'developer branch'
+- This is coming from 'dev-adrian'
+-I'm adding this from 'developer branch'
